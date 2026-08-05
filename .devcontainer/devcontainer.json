@@ -1,0 +1,8 @@
+{
+  "name": "MCP Server Test",
+  "build": {
+    "dockerfile": "Dockerfile"
+  },
+  "workspaceFolder": "/workspaces/mcp-server-test",
+  "remoteUser": "node"
+}
