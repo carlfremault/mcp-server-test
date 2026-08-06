@@ -1,0 +1,9 @@
+{
+  "name": "mcp-workspace",
+  "private": true,
+  "packageManager": "yarn@4.11.0",
+  "workspaces": [
+    "server",
+    "client"
+  ]
+}

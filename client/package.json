@@ -1,0 +1,20 @@
+{
+  "type": "module",
+  "name": "client",
+  "packageManager": "yarn@4.14.1",
+  "dependencies": {
+    "@google/genai": "^2.15.0",
+    "@modelcontextprotocol/client": "^2.0.0",
+    "dotenv": "^17.4.2"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^26.1.2",
+    "eslint": "^10.8.0",
+    "typescript": "~6.0.3",
+    "typescript-eslint": "^8.66.0"
+  },
+  "scripts": {
+    "build": "tsc && chmod 755 build/index.js"
+  }
+}
