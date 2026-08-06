@@ -4,9 +4,9 @@
     "dockerfile": "Dockerfile"
   },
   "workspaceFolder": "/workspaces/mcp-server-test",
-   "mounts": [
-    "source=pack-your-bag-node-modules-v24,target=${containerWorkspaceFolder}/node_modules,type=volume",
-    "source=pack-your-bag-extensions-v24,target=/home/node/.vscode-server/extensions,type=volume", // VSCode extensions
+  "mounts": [
+    "source=mcp-server-test-node-modules-v24,target=${containerWorkspaceFolder}/node_modules,type=volume",
+    "source=mcp-server-test-extensions-v24,target=/home/node/.vscode-server/extensions,type=volume" // VSCode extensions
   ],
   "containerEnv": {
     "SHELL": "/usr/bin/zsh",
@@ -22,7 +22,7 @@
         "bradlc.vscode-tailwindcss",
         "redhat.vscode-yaml",
         "ms-azuretools.vscode-docker",
-        "prisma.prisma",
+        "prisma.prisma"
       ],
       "settings": {
         "editor.formatOnSave": true,

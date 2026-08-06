@@ -11,3 +11,5 @@ node_modules/
 
 # Docker / Dev Container logs
 .devcontainer/*.log
+
+.env
